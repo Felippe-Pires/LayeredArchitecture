@@ -1,4 +1,5 @@
-# Sistema de Gerenciamento de Biblioteca - Arquitetura em Camadas
+Projeto Spring - Versão do Eduardo
+#Projeto String - versão da Alice
 
 ## 📚 Objetivo Educacional
 

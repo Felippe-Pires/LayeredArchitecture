@@ -1,4 +1,7 @@
+package JAVA.repository;
 import java.util.List;
+
+import JAVA.model.Usuario;
 
 public class UsuarioRepository {
 
@@ -32,3 +35,4 @@ public class UsuarioRepository {
     public void deletar(int id) {
     }
 }
+//juste3

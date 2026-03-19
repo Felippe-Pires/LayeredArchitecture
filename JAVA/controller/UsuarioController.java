@@ -1,4 +1,8 @@
+package JAVA.controller;
 import java.util.List;
+
+import JAVA.model.Usuario;
+import JAVA.service.UsuarioService;
 
 public class UsuarioController {
     private UsuarioService usuarioService;

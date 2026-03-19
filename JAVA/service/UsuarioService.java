@@ -1,4 +1,8 @@
+package JAVA.service;
 import java.util.List;
+
+import JAVA.model.Usuario;
+import JAVA.repository.UsuarioRepository;
 
 public class UsuarioService {
     private UsuarioRepository usuarioRepository;
@@ -41,3 +45,4 @@ public class UsuarioService {
     public void remover(int id) {
     }
 }
+//ajuste5

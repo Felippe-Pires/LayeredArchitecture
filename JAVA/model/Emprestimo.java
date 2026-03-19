@@ -1,3 +1,4 @@
+package JAVA.model;
 import java.time.LocalDate;
 
 public class Emprestimo {
@@ -90,3 +91,4 @@ public class Emprestimo {
                 '}';
     }
 }
+// Ajuste 1
