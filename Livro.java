@@ -2,13 +2,13 @@ public class Livro {
     private int id;
     private String nome;
     private String autor;
-    private int edicao;
+    private double edicao;
     private int quantidade;
 
     public Livro() {
     }
 
-    public Livro(int id, String nome, String autor, int edicao, int quantidade) {
+    public Livro(int id, String nome, String autor, double edicao, int quantidade) {
         this.id = id;
         this.nome = nome;
         this.autor = autor;

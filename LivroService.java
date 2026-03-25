@@ -12,7 +12,16 @@ public class LivroService {
     }
 
     public Livro cadastrar(Livro livro) {
-        return null;
+        //(Henrique): Validação antes de tudo
+        if (!Validador.validarLivro(livro)) {
+            return null;
+        }
+
+        //(Henrique): Salva no repositório e loga a mensagem
+        Livro livroSalvo = livroRepository.salvar(livro);
+        System.out.println(">>> [Henrique] Cadastro realizado com sucesso no sistema!");
+        
+        return livroSalvo;
     }
 
     public Livro buscarPorId(int id) {
